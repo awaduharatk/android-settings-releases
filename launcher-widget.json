@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "applicationId": "io.github.awaduharatk.launcherwidget",
-  "versionCode": 5000,
-  "versionName": "0.5.0",
-  "apkUrl": "https://github.com/awaduharatk/android-settings-releases/releases/download/launcher-widget-v0.5.0/launcher-widget-0.5.0.apk",
-  "sha256": "86f61c3f3e94fb86f6a3801f128992ef4a9349a4f11db683b6b09b5954d214fe",
-  "releasedAt": "2026-12-04T15:01:59Z"
+  "versionCode": 6000,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/awaduharatk/android-settings-releases/releases/download/launcher-widget-v0.6.0/launcher-widget-0.6.0.apk",
+  "sha256": "72c8eb8481375fe51e6498a19a889dffab70e1e2a3c0a5ba10886cc538d3f107",
+  "releasedAt": "2026-12-04T16:07:21Z"
 }
